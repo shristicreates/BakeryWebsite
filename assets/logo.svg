@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Baked by Shreesty Monogram Crest</title>
+  <desc id="logoDesc">Luxury circular gold crest featuring intertwined B and S monogram framed by botanical wheat sheaves and a patisserie crown.</desc>
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="50%" stop-color="#C59849"/>
+      <stop offset="100%" stop-color="#9E7128"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B08135"/>
+      <stop offset="100%" stop-color="#EAD29C"/>
+    </linearGradient>
+    <path id="topArc" d="M 42,120 A 78,78 0 1,1 198,120"/>
+    <path id="bottomArc" d="M 42,125 A 78,78 0 0,0 198,125"/>
+  </defs>
+
+  <!-- Outer Seal Rings -->
+  <circle cx="120" cy="120" r="110" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <circle cx="120" cy="120" r="103" fill="none" stroke="url(#goldGrad)" stroke-width="0.75" stroke-dasharray="3 3"/>
+  <circle cx="120" cy="120" r="72" fill="none" stroke="url(#goldGrad)" stroke-width="1"/>
+
+  <!-- Top Flourish Crown / Whisk Star -->
+  <g fill="url(#goldGrad)">
+    <path d="M120 26 C122 33 125 36 131 37 C125 39 122 42 120 48 C118 42 115 39 109 37 C115 36 118 33 120 26 Z"/>
+    <circle cx="100" cy="39" r="1.6"/>
+    <circle cx="140" cy="39" r="1.6"/>
+  </g>
+
+  <!-- Arched Seal Typography -->
+  <text fill="url(#goldGrad)" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" letter-spacing="4.2" font-weight="400">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">BAKED BY SHREESTY</textPath>
+  </text>
+
+  <text fill="url(#goldGrad)" font-family="Georgia, 'Times New Roman', serif" font-size="9" letter-spacing="3.5">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">HAUTE PATISSERIE</textPath>
+  </text>
+
+  <!-- Left Botanical Wheat / Laurel Sprig -->
+  <g stroke="url(#goldSoft)" stroke-width="1.2" fill="none" stroke-linecap="round">
+    <path d="M52 152 Q64 176 92 188"/>
+    <path d="M58 159 C54 152 57 146 62 152" fill="url(#goldSoft)" stroke="none"/>
+    <path d="M66 168 C60 163 63 156 69 162" fill="url(#goldSoft)" stroke="none"/>
+    <path d="M75 177 C68 173 71 166 78 171" fill="url(#goldSoft)" stroke="none"/>
+    <path d="M85 184 C78 182 80 175 87 179" fill="url(#goldSoft)" stroke="none"/>
+  </g>
+
+  <!-- Right Botanical Wheat / Laurel Sprig -->
+  <g stroke="url(#goldSoft)" stroke-width="1.2" fill="none" stroke-linecap="round">
+    <path d="M188 152 Q176 176 148 188"/>
+    <path d="M182 159 C186 152 183 146 178 152" fill="url(#goldSoft)" stroke="none"/>
+    <path d="M174 168 C180 163 177 156 171 162" fill="url(#goldSoft)" stroke="none"/>
+    <path d="M165 177 C172 173 169 166 162 171" fill="url(#goldSoft)" stroke="none"/>
+    <path d="M155 184 C162 182 160 175 153 179" fill="url(#goldSoft)" stroke="none"/>
+  </g>
+
+  <!-- Center Intertwined B & S Monogram -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Delicate B -->
+    <text x="86" y="138" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="68" font-style="italic" fill="url(#goldGrad)" opacity="0.96">B</text>
+    <!-- Delicate S overlapping harmoniously -->
+    <text x="116" y="146" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="64" font-style="italic" fill="url(#goldSoft)" opacity="0.92">S</text>
+  </g>
+
+  <!-- Side Diamond Accents -->
+  <g fill="url(#goldGrad)">
+    <polygon points="33,120 37,117 41,120 37,123"/>
+    <polygon points="199,120 203,117 207,120 203,123"/>
+  </g>
+</svg>

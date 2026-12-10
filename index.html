@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baked by Shreesty — Haute Pâtisserie &amp; Bespoke Cakes</title>
+  <meta name="description" content="Baked by Shreesty is a luxury artisanal pâtisserie crafting 72-hour laminated viennoiserie, single-origin chocolate tarts, macaron coffrets, and bespoke celebration cakes." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Entrance Curtain -->
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true">
+    <div class="curtain-inner">
+      <img src="assets/logo.svg" alt="" class="curtain-crest" width="96" height="96" />
+      <p class="curtain-caption">Baked by Shreesty</p>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Baked by Shreesty Home">
+        <svg class="brand-emblem" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+          <defs>
+            <linearGradient id="navGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E5C787" />
+              <stop offset="100%" stop-color="#B08135" />
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="29" fill="none" stroke="url(#navGold)" stroke-width="1.2" />
+          <circle cx="32" cy="32" r="24" fill="none" stroke="url(#navGold)" stroke-width="0.6" stroke-dasharray="2 2" />
+          <text x="15" y="42" font-family="'Cormorant Garamond', Georgia, serif" font-size="29" font-style="italic" fill="url(#navGold)">B</text>
+          <text x="31" y="45" font-family="'Cormorant Garamond', Georgia, serif" font-size="27" font-style="italic" fill="currentColor">S</text>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Baked by Shreesty</span>
+          <span class="brand-sub">Haute Pâtisserie</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#patisserie">Signature Menu</a>
+        <a href="#atelier">The Atelier</a>
+        <a href="#bespoke">Bespoke Cakes</a>
+        <a href="#salon">Visit Salon</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-ghost-icon" id="openCartBtn" aria-label="Open Pastry Box">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 8h12l1 12H5L6 8Z" />
+            <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span>Pastry Box</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button type="button" class="btn-primary btn-sm" id="openTastingBtn">Book Tasting</button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#patisserie" class="mobile-nav-link">Signature Menu</a>
+      <a href="#atelier" class="mobile-nav-link">The Atelier</a>
+      <a href="#bespoke" class="mobile-nav-link">Bespoke Cakes</a>
+      <a href="#salon" class="mobile-nav-link">Visit Salon</a>
+      <button type="button" class="btn-primary mobile-tasting-btn" id="mobileTastingBtn">Book a Private Tasting</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>Artisanal Viennoiserie &amp; Celebration Atelier</span>
+          </div>
+          <h1 class="hero-title">
+            Where French technique meets <em>warm, timeless</em> indulgence.
+          </h1>
+          <p class="hero-lead">
+            Small-batch laminated pastries, single-origin Valrhona entremets, and custom-sculpted celebration cakes—crafted at dawn by Chef Shreesty using cultured Normandy butter and botanical infusions.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#patisserie" class="btn-primary">Explore the Menu</a>
+            <button type="button" class="btn-outline" id="heroBespokeBtn">Commission a Cake</button>
+          </div>
+
+          <dl class="hero-metrics">
+            <div>
+              <dt>72 Hours</dt>
+              <dd>Cold-fermented butter lamination</dd>
+            </div>
+            <div>
+              <dt>100% Pure</dt>
+              <dd>Madagascar vanilla &amp; 24k gold leaf</dd>
+            </div>
+            <div>
+              <dt>Baked Fresh</dt>
+              <dd>Every morning at 5:30 AM</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame">
+            <img
+              src="https://images.unsplash.com/photo-1542691505-5599a182d9c7?auto=format&fit=crop&w=1400&q=85"
+              alt="Baked by Shreesty sunlit pastry counter with freshly baked viennoiserie and artisanal coffee"
+              class="hero-img"
+              onerror="this.onerror=null;this.src='assets/fallback-patisserie.svg';"
+            />
+            <div class="hero-frame-border" aria-hidden="true"></div>
+          </div>
+
+          <!-- Floating Crest Badge -->
+          <div class="hero-seal-card">
+            <img src="assets/logo.svg" alt="Baked by Shreesty Official Crest" class="hero-seal-svg" width="76" height="76" />
+            <div>
+              <p class="seal-kicker">Chef's Daily Selection</p>
+              <p class="seal-title">Pistachio Rose Entremets &amp; Cultured Croissants</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Marquee Ribbon -->
+    <div class="marquee-ribbon" aria-hidden="true">
+      <div class="marquee-track">
+        <span>72-Hour Cultured Croissants</span>
+        <span class="dot">&diams;</span>
+        <span>Madagascar Vanilla Mille-Feuille</span>
+        <span class="dot">&diams;</span>
+        <span>Pistachio &amp; Damascus Rose Entremets</span>
+        <span class="dot">&diams;</span>
+        <span>Valrhona Guanaja 70% Tart</span>
+        <span class="dot">&diams;</span>
+        <span>Bespoke Tiered Wedding Cakes</span>
+        <span class="dot">&diams;</span>
+        <span>72-Hour Cultured Croissants</span>
+        <span class="dot">&diams;</span>
+        <span>Madagascar Vanilla Mille-Feuille</span>
+        <span class="dot">&diams;</span>
+        <span>Pistachio &amp; Damascus Rose Entremets</span>
+        <span class="dot">&diams;</span>
+        <span>Valrhona Guanaja 70% Tart</span>
+        <span class="dot">&diams;</span>
+        <span>Bespoke Tiered Wedding Cakes</span>
+        <span class="dot">&diams;</span>
+      </div>
+    </div>
+
+    <!-- Signature Patisserie Menu -->
+    <section class="section menu-section" id="patisserie">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">La Carte du Jour</p>
+            <h2 class="section-title">Signature Creations</h2>
+          </div>
+          <p class="section-subtitle">
+            Each creation is thoughtfully balanced for delicate sweetness, crisp caramelization, and unforgettable texture. Curate your personal Pastry Box for salon pickup or white-glove delivery.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Menu Categories">
+          <button type="button" class="filter-btn active" data-category="all" role="tab" aria-selected="true">All Creations</button>
+          <button type="button" class="filter-btn" data-category="cakes" role="tab" aria-selected="false">Signature Cakes</button>
+          <button type="button" class="filter-btn" data-category="viennoiserie" role="tab" aria-selected="false">Viennoiserie</button>
+          <button type="button" class="filter-btn" data-category="tarts" role="tab" aria-selected="false">Tarts &amp; Entremets</button>
+          <button type="button" class="filter-btn" data-category="macarons" role="tab" aria-selected="false">Macaron Coffrets</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- Populated cleanly via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- The Atelier / Craftsmanship Story -->
+    <section class="section atelier-section" id="atelier">
+      <div class="container atelier-grid">
+        <div class="atelier-media reveal">
+          <div class="atelier-primary-frame">
+            <img
+              src="https://images.unsplash.com/photo-1744143746636-32607976f1d9?auto=format&fit=crop&w=1200&q=85"
+              alt="Artisanal golden pastries arranged fresh from the oven at Baked by Shreesty"
+              onerror="this.onerror=null;this.src='assets/fallback-patisserie.svg';"
+            />
+          </div>
+          <div class="atelier-secondary-card">
+            <img src="assets/logo.svg" alt="Baked by Shreesty Monogram Crest" width="112" height="112" />
+            <p class="crest-caption">Official Atelier Seal</p>
+            <p class="crest-note">Every box is hand-tied in silk grosgrain ribbon and sealed in embossed gold foil.</p>
+          </div>
+        </div>
+
+        <div class="atelier-copy reveal">
+          <p class="section-kicker">The Atelier Philosophy</p>
+          <h2 class="section-title">Pastry as quiet <em>architecture</em> &amp; memory.</h2>
+          <p class="body-prose">
+            Founded by pastry artisan <strong>Shreesty</strong>, our kitchen bridges classic Parisian patisserie discipline with warm, evocative aromatics—roasted Iranian pistachio, single-estate cacao, cardamom blossom, and browned Normandy butter.
+          </p>
+          <p class="body-prose">
+            We reject shortcuts, artificial stabilizers, and rushed proofing. Every croissant rests for three unhurried days before touching stone hearth; every celebration cake is layered to order with silk-smooth Swiss meringue buttercream.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-item">
+              <span class="pillar-num">01</span>
+              <h3>72-Hour Lamination</h3>
+              <p>Cultured 84% butterfat sheets folded by hand for shattering honeycomb layers.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-num">02</span>
+              <h3>Botanical Infusions</h3>
+              <p>Saffron threads, Madagascar vanilla pods, and organic Damascus rosewater.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-num">03</span>
+              <h3>Single-Origin Cacao</h3>
+              <p>Grand Cru dark couverture tempered daily for mirror glazes and ganache.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bespoke Celebration & Wedding Cakes (Dark Espresso Showcase) -->
+    <section class="section bespoke-section" id="bespoke">
+      <div class="container bespoke-grid">
+        <div class="bespoke-content reveal">
+          <p class="section-kicker kicker-gold">Bespoke Commissions</p>
+          <h2 class="section-title title-light">Sculpted Cakes for <em>Milestone</em> Gatherings</h2>
+          <p class="bespoke-lead">
+            From intimate candlelit dinners to multi-tiered architectural wedding centerpieces, Chef Shreesty designs bespoke celebration cakes tailored to your floral palette, venue atmosphere, and flavor story.
+          </p>
+
+          <div class="flavor-pairings">
+            <h3>Curated Tasting Pairings</h3>
+            <ul>
+              <li>
+                <span class="pairing-name">Noir &amp; Velvet Fig</span>
+                <span class="pairing-desc">70% dark chocolate sponge, salted espresso caramel, black mission fig compote</span>
+              </li>
+              <li>
+                <span class="pairing-name">Jardin de Pistache</span>
+                <span class="pairing-desc">Roasted pistachio biscuit, Damascus rosewater chantilly, raspberry coulis</span>
+              </li>
+              <li>
+                <span class="pairing-name">Champagne &amp; Meyer Lemon</span>
+                <span class="pairing-desc">Vanilla bean chiffon, bright lemon curd, elderflower Swiss meringue</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bespoke-actions">
+            <button type="button" class="btn-gold" id="bespokeCommissionBtn">Request a Custom Design</button>
+            <span class="lead-time-note">Minimum 10 days advance notice for tiered commissions</span>
+          </div>
+        </div>
+
+        <div class="bespoke-showcase reveal">
+          <div class="bespoke-card-main">
+            <img
+              src="https://images.unsplash.com/photo-1741865079571-6efd72a6cf92?auto=format&fit=crop&w=1200&q=85"
+              alt="Multi-tiered luxury celebration wedding cake crafted by Baked by Shreesty"
+              onerror="this.onerror=null;this.src='assets/fallback-patisserie.svg';"
+            />
+          </div>
+          <div class="bespoke-card-accent">
+            <img
+              src="https://images.unsplash.com/photo-1612198791362-c996ceb686b1?auto=format&fit=crop&w=900&q=85"
+              alt="Delicate French macaron gift arrangement"
+              onerror="this.onerror=null;this.src='assets/fallback-patisserie.svg';"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Guest Notes -->
+    <section class="section notes-section">
+      <div class="container">
+        <div class="section-header-centered reveal">
+          <p class="section-kicker">Guest Impressions</p>
+          <h2 class="section-title">Words from the Table</h2>
+        </div>
+
+        <div class="notes-grid">
+          <blockquote class="note-card reveal">
+            <p class="note-stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</p>
+            <p class="note-quote">
+              “Shreesty’s pistachio and rosewater wedding cake was genuinely the most talked-about course of the evening. Delicate, never overly sweet, and breathtaking to behold.”
+            </p>
+            <footer>
+              <strong>Ananya &amp; Kabir</strong>
+              <span>Summer Garden Wedding</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="note-card reveal">
+            <p class="note-stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</p>
+            <p class="note-quote">
+              “The honeycomb crumb on their morning croissants rivals my favorite boulangerie in Le Marais. Paired with the Valrhona tart, it’s pure weekend ritual.”
+            </p>
+            <footer>
+              <strong>Elena Vance</strong>
+              <span>Architectural Digest Contributor</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="note-card reveal">
+            <p class="note-stars" aria-label="5 out of 5 stars">&starf;&starf;&starf;&starf;&starf;</p>
+            <p class="note-quote">
+              “Even the packaging feels like an heirloom jewelry box. The macaron coffret was our go-to executive gift this season and every recipient asked for the bakery’s name.”
+            </p>
+            <footer>
+              <strong>Rohan Malhotra</strong>
+              <span>Private Client</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boutique Salon & Newsletter / Concierge -->
+    <section class="section salon-section" id="salon">
+      <div class="container salon-grid">
+        <div class="salon-info reveal">
+          <p class="section-kicker">Visit the Boutique</p>
+          <h2 class="section-title">The Tasting Salon</h2>
+          <p class="body-prose">
+            Step inside our warm marble-and-oak salon for morning viennoiserie, afternoon tea service, or scheduled cake design consultations.
+          </p>
+
+          <dl class="salon-details">
+            <div>
+              <dt>Atelier Address</dt>
+              <dd>48 Promenade Rose, Heritage Quarter</dd>
+            </div>
+            <div>
+              <dt>Salon Hours</dt>
+              <dd>Tue – Sun &middot; 8:00 AM – 7:00 PM<br /><span class="muted-small">Mondays reserved for private commissions</span></dd>
+            </div>
+            <div>
+              <dt>Concierge Desk</dt>
+              <dd>concierge@bakedbyshreesty.com &middot; +1 (555) 284-1920</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="salon-newsletter reveal">
+          <div class="newsletter-card">
+            <img src="assets/logo.svg" alt="" class="newsletter-crest" width="56" height="56" aria-hidden="true" />
+            <h3>Join the Secret Menu List</h3>
+            <p>
+              Receive early invitations to seasonal tasting flights, festive coffret drops, and limited-edition weekend bakes.
+            </p>
+            <form class="newsletter-form" id="newsletterForm">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input type="email" id="newsletterEmail" placeholder="your.email@domain.com" required />
+              <button type="submit" class="btn-primary">Reserve Access</button>
+            </form>
+            <p class="form-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Baked by Shreesty Crest" width="72" height="72" />
+        <div>
+          <h4>Baked by Shreesty</h4>
+          <p>Haute Pâtisserie &amp; Bespoke Confectionery</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#patisserie">Signature Menu</a>
+        <a href="#atelier">The Atelier</a>
+        <a href="#bespoke">Bespoke Cakes</a>
+        <a href="#salon">Visit Salon</a>
+      </div>
+
+      <div class="footer-meta">
+        <p>&copy; <span id="currentYear">2026</span> Baked by Shreesty. Handcrafted with cultured butter &amp; devotion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Pastry Box (Cart Drawer) -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your Pastry Box" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="drawer-kicker">Curated Selection</p>
+        <h2>Your Pastry Box</h2>
+      </div>
+      <button type="button" class="close-icon-btn" id="closeCartBtn" aria-label="Close Pastry Box">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Rendered by app.js -->
+    </div>
+
+    <div class="drawer-footer" id="cartFooter">
+      <div class="gift-note-wrap">
+        <label for="giftNote">Complimentary Calligraphy Card Note</label>
+        <input type="text" id="giftNote" maxlength="120" placeholder="Optional message for your silk-ribbon box..." />
+      </div>
+      <div class="subtotal-row">
+        <span>Estimated Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <button type="button" class="btn-primary btn-full" id="checkoutBtn">Complete Salon Pre-Order</button>
+      <p class="checkout-note" id="checkoutConfirmation" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <!-- Bespoke Cake / Tasting Modal -->
+  <div class="modal-backdrop" id="tastingModalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="close-icon-btn modal-close" id="closeModalBtn" aria-label="Close Tasting Modal">&times;</button>
+      <div class="modal-header">
+        <img src="assets/logo.svg" alt="" width="54" height="54" aria-hidden="true" />
+        <p class="section-kicker">Private Concierge</p>
+        <h2 id="modalTitle">Commission a Cake or Tasting</h2>
+        <p class="modal-sub">Share your celebration details and Chef Shreesty’s atelier will reply within 24 hours with sketches and flavor notes.</p>
+      </div>
+
+      <form class="tasting-form" id="tastingForm">
+        <div class="form-row">
+          <div class="field">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" required placeholder="e.g., Camille Laurent" />
+          </div>
+          <div class="field">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" required placeholder="camille@domain.com" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="occasionType">Occasion</label>
+            <select id="occasionType">
+              <option value="Wedding Tiered Cake">Wedding Tiered Cake</option>
+              <option value="Private Tasting Flight">Private Tasting Flight</option>
+              <option value="Milestone Birthday">Milestone Birthday</option>
+              <option value="Corporate Luxury Gifting">Corporate Luxury Gifting</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="eventDate">Preferred Date</label>
+            <input type="date" id="eventDate" required />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="flavorVision">Flavor &amp; Aesthetic Vision</label>
+          <textarea id="flavorVision" rows="3" placeholder="Tell us about your guest count, floral palette, or preferred flavor pairings..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full">Send Atelier Inquiry</button>
+        <p class="form-feedback" id="tastingFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastNotice" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

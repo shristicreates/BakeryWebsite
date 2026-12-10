@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#261B15"/>
+      <stop offset="100%" stop-color="#140D0A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C787"/>
+      <stop offset="100%" stop-color="#B08135"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.4"/>
+  <circle cx="400" cy="270" r="88" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.8"/>
+  <circle cx="400" cy="270" r="78" fill="none" stroke="url(#gold)" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="366" y="294" font-family="Georgia, serif" font-size="68" font-style="italic" fill="url(#gold)">B</text>
+  <text x="398" y="302" font-family="Georgia, serif" font-size="64" font-style="italic" fill="#FAF6F0" opacity="0.9">S</text>
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="6" fill="url(#gold)">BAKED BY SHREESTY</text>
+  <text x="400" y="438" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="4" fill="#D8C9B8" opacity="0.75">HAUTE PATISSERIE &amp; CONFECTIONERY</text>
+</svg>
